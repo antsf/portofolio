@@ -3,7 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>.Antasofa — Mobile App Developer</title>
+<title>Arfi Antasofa — Flutter &amp; Android Developer</title>
+<meta name="description" content="Arfi Antasofa, Flutter &amp; Android developer. Offline-first, real-time mobile apps for logistics, retail and operations, shipped to the Play Store.">
+<meta property="og:title" content="Arfi Antasofa — Flutter &amp; Android Developer">
+<meta property="og:description" content="Offline-first, real-time mobile apps for logistics, retail and operations, shipped to the Play Store.">
+<meta property="og:url" content="https://antsf.github.io/portofolio/">
+<meta property="og:type" content="website">
+<!-- TODO: add og:image (1200x630 screenshot of the site) so the link shows a preview on WhatsApp/LinkedIn -->
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -99,6 +105,15 @@ nav.scrolled {
   transition: transform 0.2s, background 0.2s;
 }
 .nav-cta:hover { transform: translateY(-1px); background: #d8ff6a; }
+.nav-right { display: flex; align-items: center; gap: 12px; }
+.nav-toggle {
+  display: none; width: 36px; height: 36px; border-radius: 50%;
+  background: var(--bg3); border: 0.5px solid var(--border2); cursor: pointer;
+  flex-direction: column; align-items: center; justify-content: center; gap: 5px;
+}
+.nav-toggle span { display: block; width: 14px; height: 1.5px; background: var(--text); transition: transform 0.25s; }
+nav.open .nav-toggle span:first-child { transform: translateY(3.25px) rotate(45deg); }
+nav.open .nav-toggle span:last-child { transform: translateY(-3.25px) rotate(-45deg); }
 body::before {
   content: '';
   position: fixed; inset: 0;
@@ -179,12 +194,13 @@ body::before {
   margin-bottom: 40px;
   overflow-wrap: break-word;
 }
-.hero h1 .gray { color: rgba(255,255,255,0.18); }
+.hero h1 .gray { color: rgba(255,255,255,0.38); }
 .hero h1 .accent-word { color: var(--accent); }
 .hero-bottom {
   display: flex; align-items: flex-end; justify-content: space-between;
   gap: 40px;
 }
+.hero-who { display: block; color: var(--text); font-weight: 500; margin-bottom: 8px; }
 .hero-desc {
   font-size: 16px; color: var(--muted2);
   max-width: 440px; line-height: 1.7;
@@ -285,7 +301,7 @@ body::before {
   line-height: 1.05;
   margin-bottom: 16px;
 }
-.section-title .muted { color: var(--muted); }
+.section-title .muted { color: var(--muted2); }
 #projects { padding-top: 170px; }
 .divider { height: 0.5px; background: var(--border); max-width: 1140px; margin: 0 auto; }
 .project-card {
@@ -314,7 +330,7 @@ body::before {
 }
 .project-card.highlight::before { opacity: 0.6; }
 .project-card.highlight:hover::before { opacity: 1; }
-.proj-emoji { font-size: 28px; }
+.proj-emoji { font-size: 28px; line-height: 1; }
 .proj-name {
   font-family: var(--font-head); font-size: 17px;
   font-weight: 800; letter-spacing: -0.02em;
@@ -328,9 +344,37 @@ body::before {
   border-radius: 100px;
   background: var(--bg3);
   border: 0.5px solid var(--border);
-  color: var(--muted);
+  color: var(--muted2);
   letter-spacing: 0.04em;
 }
+.proj-top { display: flex; align-items: center; justify-content: space-between; }
+.proj-label {
+  font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--muted2); border: 0.5px solid var(--border2); border-radius: 100px; padding: 3px 10px;
+}
+.proj-kind { font-size: 12px; color: var(--accent); letter-spacing: 0.04em; margin-top: -8px; }
+.proj-stat { font-size: 12px; color: var(--text); font-weight: 500; }
+.proj-link { font-size: 12px; font-weight: 600; color: var(--muted2); letter-spacing: 0.03em; transition: color 0.2s; }
+.project-card:hover .proj-link { color: var(--accent); }
+.project-card.wip { border-style: dashed; }
+.project-card.wip:hover { transform: none; }
+.projects-grid.two { grid-template-columns: repeat(2, 1fr); }
+.sub-title {
+  font-family: var(--font-head); font-size: 20px; font-weight: 800;
+  letter-spacing: -0.02em; margin: 64px 0 20px;
+}
+.oss-list { display: flex; flex-direction: column; }
+.oss-row {
+  display: flex; align-items: center; gap: 20px;
+  padding: 18px 0; border-bottom: 0.5px solid var(--border);
+  transition: padding-left 0.3s ease;
+}
+.oss-row:first-child { border-top: 0.5px solid var(--border); }
+.oss-row:hover { padding-left: 12px; }
+.oss-row:hover .oss-name, .oss-row:hover .oss-arrow { color: var(--accent); }
+.oss-name { font-family: var(--font-head); font-size: 14px; font-weight: 700; min-width: 240px; transition: color 0.2s; }
+.oss-desc { flex: 1; font-size: 13px; color: var(--muted2); font-weight: 300; }
+.oss-arrow { color: var(--muted); transition: color 0.2s; }
 .about-layout { display: grid; grid-template-columns: 1fr 1.1fr; gap: 100px; align-items: start; }
 .about-text { font-size: 15px; color: var(--muted2); line-height: 1.85; font-weight: 300; margin-bottom: 20px; }
 .about-text strong { color: var(--text); font-weight: 500; }
@@ -476,7 +520,13 @@ body::before {
   font-weight: 800; letter-spacing: -0.04em;
   line-height: 1.05; margin-bottom: 20px;
 }
-.contact-sub { font-size: 16px; color: var(--muted2); max-width: 400px; margin: 0 auto 56px; font-weight: 300; }
+.contact-sub { font-size: 16px; color: var(--muted2); max-width: 440px; margin: 0 auto 24px; font-weight: 300; }
+.contact-email {
+  display: inline-block; margin-bottom: 40px;
+  font-family: var(--font-head); font-size: clamp(16px, 2.4vw, 24px); font-weight: 700;
+  color: var(--accent); border-bottom: 1px solid rgba(200,242,90,0.3);
+  overflow-wrap: anywhere;
+}
 .contact-links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 .contact-link {
   display: flex; align-items: center; gap: 9px;
@@ -517,8 +567,16 @@ footer {
 @media (max-width: 900px) {
   nav { padding: 20px 24px; }
   nav.scrolled { padding: 14px 24px; }
-  .nav-links { display: none; }
-  .hero { padding: 100px 24px 60px; }
+  .nav-links {
+    display: none; position: absolute; top: 100%; left: 0; right: 0;
+    flex-direction: column; gap: 0; padding: 8px 24px 16px;
+    background: rgba(8,8,8,0.97); border-bottom: 0.5px solid var(--border);
+  }
+  .nav-links a { padding: 12px 0; font-size: 15px; }
+  nav.open .nav-links { display: flex; }
+  nav.open { background: rgba(8,8,8,0.97); }
+  .nav-toggle { display: flex; }
+  .hero { padding: 120px 24px 60px; min-height: auto; }
   .hero-scroll-hint { display: none; }
   .hero-bottom { flex-direction: column; gap: 32px; }
   .section-title { font-size: clamp(28px, 7vw, 60px); }
@@ -531,11 +589,21 @@ footer {
   .contact-big { font-size: clamp(28px, 8vw, 68px); overflow-wrap: break-word; }
   footer { padding: 24px; flex-direction: column; gap: 8px; text-align: center; }
   #projects { padding-top: 120px; }
-  .projects-grid { grid-template-columns: 1fr; }
+  .projects-grid, .projects-grid.two { grid-template-columns: 1fr; }
+  .oss-row { flex-wrap: wrap; gap: 4px 12px; }
+  .oss-name { min-width: 0; }
+  .oss-desc { flex-basis: 100%; order: 3; }
   .project-card.span-2 { grid-column: span 1; }
 }
+@media (hover: none), (pointer: coarse) {
+  .cursor, .cursor-ring { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal, .reveal-left, .reveal-right, .reveal-scale, .line-reveal span { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .marquee-track, .hero-badge-dot, .hero-scroll-hint::before { animation: none; }
+}
 </style>
-<base target="_blank">
 </head>
 <body>
 <div class="progress-bar" id="progress"></div>
@@ -550,7 +618,10 @@ footer {
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
   </div>
-  <a class="nav-cta" href="#contact">Hire Me</a>
+  <div class="nav-right">
+    <a class="nav-cta" href="#contact">Hire Me</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
 </nav>
 <section class="hero" id="home">
   <div class="hero-bg-text">APPS</div>
@@ -558,7 +629,7 @@ footer {
   <div class="hero-inner">
     <div class="hero-badge">
       <div class="hero-badge-dot"></div>
-      Available for freelance
+      Available for freelance &amp; full-time
     </div>
     <h1>
       <div class="line-reveal"><span>Building apps</span></div>
@@ -566,11 +637,12 @@ footer {
       <div class="line-reveal" style="transition-delay:0.16s"><span><span class="gray">want to use.</span></span></div>
     </h1>
     <div class="hero-bottom">
-      <p class="hero-desc">Got an app idea, a messy codebase, or a product that needs to ship? I turn those into clean, scalable mobile experiences — from first sketch to the Play Store.</p>
+      <p class="hero-desc"><strong class="hero-who">Flutter &amp; Android developer for startups and SMEs in logistics, retail and operations.</strong> Got an app idea, a messy codebase, or a product that needs to ship? I turn those into clean, scalable mobile experiences — from first sketch to the Play Store.</p>
       <div class="hero-stats">
+        <!-- TODO: pick one experience number and use it everywhere (hero, About, GitHub README). Freelance started 2019. -->
         <div><div class="stat-val">3<span class="plus">+</span></div><div class="stat-key">Years exp</div></div>
         <div><div class="stat-val">7<span class="plus">+</span></div><div class="stat-key">Live products</div></div>
-        <div><div class="stat-val" style="color:var(--accent2);">AI</div><div class="stat-key">Workflow</div></div>
+        <div><div class="stat-val">2K<span class="plus">+</span></div><div class="stat-key">Downloads</div></div>
       </div>
     </div>
   </div>
@@ -586,7 +658,7 @@ footer {
     <span class="marquee-item">Supabase <span class="marquee-sep">✦</span></span>
     <span class="marquee-item">Firebase <span class="marquee-sep">✦</span></span>
     <span class="marquee-item">AI Workflow <span class="marquee-sep">✦</span></span>
-    <span class="marquee-item">Swift Learning <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Riverpod <span class="marquee-sep">✦</span></span>
     <span class="marquee-item">Flutter <span class="marquee-sep">✦</span></span>
     <span class="marquee-item">Kotlin <span class="marquee-sep">✦</span></span>
     <span class="marquee-item">Jetpack Compose <span class="marquee-sep">✦</span></span>
@@ -596,55 +668,98 @@ footer {
     <span class="marquee-item">Supabase <span class="marquee-sep">✦</span></span>
     <span class="marquee-item">Firebase <span class="marquee-sep">✦</span></span>
     <span class="marquee-item">AI Workflow <span class="marquee-sep">✦</span></span>
-    <span class="marquee-item">Swift Learning <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Riverpod <span class="marquee-sep">✦</span></span>
   </div>
 </div>
 <section class="section" id="projects">
   <div class="section-eyebrow reveal-left">Projects</div>
   <h2 class="section-title reveal-left reveal-delay-1">What I've<br><span class="muted">shipped.</span></h2>
   <div class="projects-grid">
-    <a class="project-card highlight span-2 reveal-left" href="https://play.google.com/store/apps/details?id=com.prahu.trantara" target="_blank">
-      <div class="proj-emoji">🚢</div>
-      <div class="proj-name">Ferry Ticketing</div>
-      <div class="proj-desc">Online passenger ferry ticket booking — no more queuing at the port. Search schedules, check availability, choose passengers, <strong>pay securely, and download e-tickets &amp; receipts directly from the app</strong>.</div>
-      <div class="proj-tags"><span class="proj-tag">Flutter</span><span class="proj-tag">REST API</span><span class="proj-tag">Booking Flow</span></div>
-    </a>
-    <a class="project-card highlight reveal-right" href="https://play.google.com/store/apps/details?id=com.astech.antpos" target="_blank">
-      <div class="proj-emoji">🛒</div>
-      <div class="proj-name">POS Application</div>
-      <div class="proj-desc">Point of Sale built with Kotlin Compose — <strong>offline-first</strong>, runs without internet. Fast transactions, high reliability.</div>
-      <div class="proj-tags"><span class="proj-tag">Kotlin</span><span class="proj-tag">Jetpack Compose</span><span class="proj-tag">Offline-first</span><span class="proj-tag">Android</span></div>
-    </a>
-    <a class="project-card highlight reveal-left" href="https://play.google.com/store/apps/details?id=com.phbid_darat.supir" target="_blank">
-      <div class="proj-emoji">📍</div>
-      <div class="proj-name">Logistics Tracking</div>
+    <a class="project-card highlight span-2 reveal-left" href="https://play.google.com/store/apps/details?id=com.phbid_darat.supir" target="_blank" rel="noopener">
+      <div class="proj-top"><span class="proj-emoji">📍</span><span class="proj-label">Prahu Hub</span></div>
+      <div class="proj-name">Driver Hub</div>
+      <div class="proj-kind">Logistics tracking</div>
       <div class="proj-desc"><strong>Real-time</strong> fleet and cargo position monitoring for operational-scale logistics systems.</div>
-      <div class="proj-tags"><span class="proj-tag">Kotlin</span><span class="proj-tag">Jetpack Compose</span><span class="proj-tag">Real-time</span><span class="proj-tag">Maps</span></div>
+      <div class="proj-stat">1K+ downloads · 4.4★ from 27 reviews</div>
+      <div class="proj-tags"><span class="proj-tag">Kotlin</span><span class="proj-tag">Jetpack Compose</span><span class="proj-tag">Maps</span></div>
+      <div class="proj-link">View on Play Store ↗</div>
     </a>
-    <a class="project-card highlight span-2 reveal-right" href="https://play.google.com/store/apps/details?id=org.seameoceccep.Anaking" target="_blank">
-      <div class="proj-emoji">👶</div>
-      <div class="proj-name">Parenting Platform</div>
-      <div class="proj-desc">A comprehensive digital platform supporting parents of children aged 0–4 — <strong>growth monitoring, early detection</strong>, play ideas, parenting articles, forums, webinars, and online classes.</div>
-      <div class="proj-tags"><span class="proj-tag">Flutter</span><span class="proj-tag">Parenting</span><span class="proj-tag">Health Tech</span></div>
+    <a class="project-card highlight reveal-right" href="https://play.google.com/store/apps/details?id=com.prahu.trantara" target="_blank" rel="noopener">
+      <div class="proj-top"><span class="proj-emoji">🚢</span><span class="proj-label">Prahu Hub</span></div>
+      <div class="proj-name">Trantara</div>
+      <div class="proj-kind">Ferry ticketing</div>
+      <div class="proj-desc">Book ferry tickets without queuing at the port. Search schedules, pick passengers, <strong>pay securely and download e-tickets</strong> in the app.</div>
+      <div class="proj-tags"><span class="proj-tag">Flutter</span><span class="proj-tag">REST API</span></div>
+      <div class="proj-link">View on Play Store ↗</div>
     </a>
-    <a class="project-card reveal-left" href="https://play.google.com/store/apps/details?id=com.draiv.draiv_logistik_supplier" target="_blank">
-      <div class="proj-emoji">📦</div>
-      <div class="proj-name">Draiv — Inventory & Stock Opname</div>
+    <a class="project-card highlight reveal-left" href="https://play.google.com/store/apps/details?id=com.astech.antpos" target="_blank" rel="noopener">
+      <div class="proj-top"><span class="proj-emoji">🛒</span><span class="proj-label">Own product</span></div>
+      <div class="proj-name">Ant POS</div>
+      <div class="proj-kind">Point of sale</div>
+      <div class="proj-desc">Point of sale for small shops that keeps working <strong>offline</strong>. Fast transactions, high reliability.</div>
+      <div class="proj-tags"><span class="proj-tag">Kotlin</span><span class="proj-tag">Jetpack Compose</span><span class="proj-tag">Offline-first</span></div>
+      <div class="proj-link">View on Play Store ↗</div>
+    </a>
+    <a class="project-card highlight span-2 reveal-right" href="https://play.google.com/store/apps/details?id=org.seameoceccep.Anaking" target="_blank" rel="noopener">
+      <div class="proj-top"><span class="proj-emoji">👶</span><span class="proj-label">Client</span></div>
+      <div class="proj-name">ANAKING</div>
+      <div class="proj-kind">Parenting platform</div>
+      <div class="proj-desc">A digital platform for parents of children aged 0–4: <strong>growth monitoring, early detection</strong>, play ideas, articles, forums, webinars and online classes.</div>
+      <div class="proj-tags"><span class="proj-tag">Flutter</span></div>
+      <div class="proj-link">View on Play Store ↗</div>
+    </a>
+    <a class="project-card reveal-left" href="https://play.google.com/store/apps/details?id=com.tambal_ban" target="_blank" rel="noopener">
+      <div class="proj-top"><span class="proj-emoji">🔧</span><span class="proj-label">Own product</span></div>
+      <div class="proj-name">Tambal Ban Online</div>
+      <div class="proj-kind">Tire repair locator</div>
+      <div class="proj-desc">Find the nearest tire repair shop with <strong>map-based location detection</strong>, plus a web admin dashboard.</div>
+      <div class="proj-stat">1K+ downloads</div>
+      <div class="proj-tags"><span class="proj-tag">Kotlin</span><span class="proj-tag">Google Maps</span><span class="proj-tag">Firebase</span></div>
+      <div class="proj-link">View on Play Store ↗</div>
+    </a>
+    <a class="project-card reveal-right" href="https://play.google.com/store/apps/details?id=com.draiv.draiv_logistik_supplier" target="_blank" rel="noopener">
+      <div class="proj-top"><span class="proj-emoji">📦</span><span class="proj-label">Client</span></div>
+      <div class="proj-name">Draiv Stock</div>
+      <div class="proj-kind">Inventory &amp; stock opname</div>
       <div class="proj-desc">Speeds up stock recording and <strong>reduces human error</strong> during stocktaking.</div>
       <div class="proj-tags"><span class="proj-tag">Flutter</span><span class="proj-tag">Offline-first</span></div>
+      <div class="proj-link">View on Play Store ↗</div>
     </a>
-    <a class="project-card reveal-right" href="https://play.google.com/store/apps/details?id=id.loundrygo.client" target="_blank">
-      <div class="proj-emoji">🧺</div>
-      <div class="proj-name">LoundryGo — Laundry Management</div>
-      <div class="proj-desc">Order management and <strong>real-time laundry status tracking</strong> for operational efficiency.</div>
-      <div class="proj-tags"><span class="proj-tag">Flutter</span><span class="proj-tag">Order Mgmt</span></div>
+    <a class="project-card reveal-left" href="https://play.google.com/store/apps/details?id=id.loundrygo.client" target="_blank" rel="noopener">
+      <div class="proj-top"><span class="proj-emoji">🧺</span><span class="proj-label">Client</span></div>
+      <div class="proj-name">LoundryGo</div>
+      <div class="proj-kind">Laundry management</div>
+      <div class="proj-desc">Order management and <strong>real-time laundry status tracking</strong> for laundry businesses.</div>
+      <div class="proj-tags"><span class="proj-tag">Flutter</span></div>
+      <div class="proj-link">View on Play Store ↗</div>
     </a>
-    <a class="project-card reveal-left" href="https://play.google.com/store/apps/details?id=com.tambal_ban" target="_blank">
-      <div class="proj-emoji">🔧</div>
-      <div class="proj-name">Tire Repair Locator</div>
-      <div class="proj-desc">Nearest tire repair location search with <strong>map-based user location detection</strong>.</div>
-      <div class="proj-tags"><span class="proj-tag">Kotlin</span><span class="proj-tag">XML</span><span class="proj-tag">Google Maps</span><span class="proj-tag">Geolocation</span></div>
-    </a>
+  </div>
+
+  <!-- TODO: for each card, add 1-2 screenshots and your role (solo / team, what you built) -->
+  <h3 class="sub-title reveal-left">Building now</h3>
+  <div class="projects-grid two">
+    <div class="project-card wip reveal-left">
+      <div class="proj-top"><span class="proj-emoji">🌱</span><span class="proj-label">In progress</span></div>
+      <div class="proj-name">Rumah Kaca</div>
+      <div class="proj-kind">AI agent control plane</div>
+      <div class="proj-desc">A local dashboard to <strong>monitor and steer AI coding agents</strong> (Hermes, Claude Code) running on one machine. I use it to ship client work faster.</div>
+      <div class="proj-tags"><span class="proj-tag">AI agents</span><span class="proj-tag">Dashboard</span></div>
+    </div>
+    <div class="project-card wip reveal-right">
+      <div class="proj-top"><span class="proj-emoji">💸</span><span class="proj-label">In progress</span></div>
+      <div class="proj-name">Expense</div>
+      <div class="proj-kind">Personal finance tracker</div>
+      <div class="proj-desc">A <strong>personal finance tracker</strong> built with Flutter, from icon design to architecture decisions.</div>
+      <div class="proj-tags"><span class="proj-tag">Flutter</span></div>
+    </div>
+  </div>
+
+  <h3 class="sub-title reveal-left">Open source</h3>
+  <div class="oss-list reveal-right">
+    <a class="oss-row" href="https://github.com/antsf/flutter_corekit" target="_blank" rel="noopener"><span class="oss-name">flutter_corekit</span><span class="oss-desc">Core Flutter package: networking, secure storage, theming</span><span class="oss-arrow">↗</span></a>
+    <a class="oss-row" href="https://github.com/antsf/antsf_flutter_starter" target="_blank" rel="noopener"><span class="oss-name">antsf_flutter_starter</span><span class="oss-desc">App-starter building blocks: go_router auth guards + Riverpod</span><span class="oss-arrow">↗</span></a>
+    <a class="oss-row" href="https://github.com/antsf/flutter_notification_wrapper" target="_blank" rel="noopener"><span class="oss-name">flutter_notification_wrapper</span><span class="oss-desc">One interface over FCM and Awesome Notifications</span><span class="oss-arrow">↗</span></a>
+    <a class="oss-row" href="https://github.com/antsf/peta-koperasi" target="_blank" rel="noopener"><span class="oss-name">peta-koperasi</span><span class="oss-desc">Crowdsourced map of village cooperatives across Indonesia</span><span class="oss-arrow">↗</span></a>
   </div>
 </section>
 <div class="divider"></div>
@@ -657,6 +772,7 @@ footer {
       <div class="exp-right">
         <div class="exp-role">Mobile App<br>Developer</div>
         <ul class="exp-bullets">
+          <li>Shipped <strong>Driver Hub</strong> (1K+ downloads, 4.4★) and <strong>Trantara</strong> to the Play Store</li>
           <li>Developing mobile apps using <strong>Flutter</strong> and <strong>Kotlin</strong></li>
           <li>Implementing modern Android architecture with <strong>Jetpack Compose</strong></li>
           <li>API integration and production app performance optimization</li>
@@ -665,7 +781,8 @@ footer {
       </div>
     </div>
     <div class="exp-item reveal-right reveal-delay-1">
-      <div class="exp-left"><div class="exp-period">2+ Years</div><div class="exp-co">Morning Glory Enterprise</div><div class="exp-badge">Flutter Dev</div></div>
+      <div class="exp-left"><!-- TODO: replace with exact months, e.g. Mar 2023 – Sep 2025 -->
+      <div class="exp-period">2+ Years</div><div class="exp-co">Morning Glory Enterprise</div><div class="exp-badge">Flutter Dev</div></div>
       <div class="exp-right">
         <div class="exp-role">Flutter<br>Developer</div>
         <ul class="exp-bullets">
@@ -678,7 +795,8 @@ footer {
       </div>
     </div>
     <div class="exp-item reveal-left reveal-delay-2">
-      <div class="exp-left"><div class="exp-period">Previous</div><div class="exp-co">Elisoft</div><div class="exp-badge">Flutter Dev</div></div>
+      <div class="exp-left"><!-- TODO: replace with exact months, e.g. Jan 2022 – Feb 2023 -->
+      <div class="exp-period">Previous</div><div class="exp-co">Elisoft</div><div class="exp-badge">Flutter Dev</div></div>
       <div class="exp-right">
         <div class="exp-role">Flutter<br>Developer</div>
         <ul class="exp-bullets">
@@ -694,7 +812,7 @@ footer {
         <div class="exp-role">Web Developer<br>&amp; UI/UX</div>
         <ul class="exp-bullets">
           <li>Built websites, apps, and <strong>UI/UX designs</strong> across various freelance projects</li>
-          <li>Founded full-stack and design skills through real client work</li>
+          <li>Built a foundation in full-stack and design through real client work</li>
         </ul>
       </div>
     </div>
@@ -710,7 +828,7 @@ footer {
         <div class="stack-cell-label">Mobile</div>
         <div class="tag-wrap">
           <span class="tag hi">Flutter</span><span class="tag hi">Kotlin</span><span class="tag hi">Jetpack Compose</span>
-          <span class="tag">Riverpod</span><span class="tag">BLoC</span><span class="tag">GetX</span><span class="tag dim">Swift ↗</span>
+          <span class="tag">Riverpod</span><span class="tag">BLoC</span><span class="tag">GetX</span><span class="tag dim">Swift (learning)</span>
         </div>
       </div>
       <div class="stack-cell">
@@ -740,7 +858,7 @@ footer {
       <h2 class="section-title reveal-left reveal-delay-1">An engineer who<br><span class="muted">gives a damn about design.</span></h2>
       <p class="about-text reveal-left reveal-delay-2">3+ years building mobile apps that actually work — for logistics, operations, business management, and more. The kind of apps that hold up in the real world, not just in demos.</p>
       <p class="about-text reveal-left reveal-delay-3">Comfortable across the full stack: <strong>Flutter, Android Native, UI/UX in Figma</strong>, backend integration, and web dashboards (<strong>React, Next.js, Tailwind</strong>). Whether you need a full product built from scratch or an existing one cleaned up and scaled — that's the zone.</p>
-      <p class="about-text reveal-left reveal-delay-4">Currently also working as an <em>AI Orchestrator</em> — using Claude and AI-assisted workflows to ship faster without cutting corners. Next up: <strong>iOS Native with Swift</strong>.</p>
+      <p class="about-text reveal-left reveal-delay-4">Currently also working as an <em>AI Orchestrator</em>: I'm building <strong>Rumah Kaca</strong>, a dashboard to monitor and steer AI coding agents, and use it daily to ship faster without cutting corners. Next up: <strong>iOS Native with Swift</strong>.</p>
       <a class="about-cta reveal-left" href="#contact">Let's build something →</a>
     </div>
     <div class="services reveal-right reveal-delay-2">
@@ -758,11 +876,13 @@ footer {
   <div class="contact-box reveal-scale">
     <div class="section-eyebrow">Contact</div>
     <div class="contact-big">Let's<br>collaborate.</div>
-    <p class="contact-sub">Open for freelance projects, full-time roles, or just to chat about technology and mobile dev.</p>
+    <p class="contact-sub">Open for freelance Flutter &amp; Android projects and full-time roles. Tell me what you're building and I'll get back to you.</p>
+    <a class="contact-email" href="mailto:arfiantasofa@gmail.com">arfiantasofa@gmail.com</a>
+    <!-- TODO: add a CV link (PDF) and, if you like, your usual reply time -->
     <div class="contact-links">
-      <a class="contact-link" href="https://github.com/antsf" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>GitHub</a>
-      <a class="contact-link" href="https://www.linkedin.com/in/arfi-antasofa-45aa43a3/" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
-      <a class="contact-link" href="https://www.upwork.com/freelancers/~017135d4293fad9b3b?mp_source=share" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.546-1.405 0-2.543-1.14-2.546-2.546V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/></svg>Upwork</a>
+      <a class="contact-link" href="https://github.com/antsf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>GitHub</a>
+      <a class="contact-link" href="https://www.linkedin.com/in/arfi-antasofa-45aa43a3/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
+      <a class="contact-link" href="https://www.upwork.com/freelancers/~017135d4293fad9b3b?mp_source=share" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.546-1.405 0-2.543-1.14-2.546-2.546V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/></svg>Upwork</a>
       <a class="contact-link" href="mailto:arfiantasofa@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>Email</a>
     </div>
   </div>
@@ -782,6 +902,15 @@ const nav = document.getElementById('nav');
 window.addEventListener('scroll', () => {
   nav.classList.toggle('scrolled', window.scrollY > 60);
 });
+const navToggle = document.getElementById('navToggle');
+navToggle.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  navToggle.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => {
+  nav.classList.remove('open');
+  navToggle.setAttribute('aria-expanded', 'false');
+}));
 const cursor = document.getElementById('cursor');
 const ring = document.getElementById('cursorRing');
 let mouseX = 0, mouseY = 0, ringX = 0, ringY = 0;
