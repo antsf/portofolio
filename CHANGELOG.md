@@ -11,7 +11,9 @@
 ### Added
 - Project cards for RoRo Scanner (5K+ downloads, 4.2★) and JN Member (1K+ downloads, 4.5★), built at MGE for Prahu Hub
 - Hero stats: 7+ → 9+ live products, 2K+ → 8K+ downloads
-- Experience: RoRo Scanner and JN Member credited to Morning Glory Enterprise (MGE), Prahu Hub's vendor; Prahu Hub entry notes the IT division moving in-house
+- Experience: Prahu Hub entry notes RoRo Scanner and JN Member were built at MGE, Prahu Hub's vendor, before its IT division moved in-house
+- Open source: added pub.dev packages widget_to_img and save_to_dir; dropped an older repo
+- Stack and services: Claude AI → Claude Code, to match the GitHub profile
 
 ## 2026-12-17
 
@@ -27,7 +29,7 @@
 
 ### Added
 - "Building now" section (Rumah Kaca, Expense)
-- "Open source" list (flutter_corekit, antsf_flutter_starter, flutter_notification_wrapper, peta-koperasi)
+- "Open source" list (flutter_corekit, antsf_flutter_starter, flutter_notification_wrapper)
 - Mobile menu button
 - Custom cursor hidden on touch screens; reduced-motion support
 
