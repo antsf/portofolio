@@ -6,6 +6,12 @@
      May 2026 – now      : Plain HTML (GitHub Pages)
 -->
 
+## 2026-12-18
+
+### Added
+- Project cards for RoRo Scanner (5K+ downloads, 4.2★) and JN Member (1K+ downloads, 4.5★), both Prahu Hub
+- Hero stats: 7+ → 9+ live products, 2K+ → 8K+ downloads
+
 ## 2026-12-17
 
 ### Changed

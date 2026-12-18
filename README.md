@@ -4,8 +4,8 @@ Portofolio pribadi Antasofa, Mobile App Developer. Dibikin pake HTML, CSS, dan J
 
 ## Isi
 
-- **Hero** — intro + stats (3+ tahun exp, 7+ live products, 2K+ downloads)
-- **Projects** — 7 app yang udah rilis ke Play Store (Driver Hub, Trantara, Ant POS, ANAKING, Tambal Ban Online, Draiv Stock, LoundryGo), plus Building now (Rumah Kaca, Expense) dan Open source
+- **Hero** — intro + stats (3+ tahun exp, 9+ live products, 8K+ downloads)
+- **Projects** — 9 app yang udah rilis ke Play Store (Driver Hub, Trantara, RoRo Scanner, JN Member, Ant POS, ANAKING, Tambal Ban Online, Draiv Stock, LoundryGo), plus Building now (Rumah Kaca, Expense) dan Open source
 - **Experience** — Prahu Hub, Morning Glory Enterprise, Elisoft, Freelance (2019–2021)
 - **Tech Stack** — Mobile (Flutter, Kotlin, Jetpack Compose), Backend & Web (Express.js, TypeScript, Supabase, Firebase, React, Next.js, Tailwind), Design (Figma)
 - **About & Services** — ringkasan keahlian + layanan
