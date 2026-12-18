@@ -12,7 +12,7 @@
 - Project cards for RoRo Scanner (5K+ downloads, 4.2★) and JN Member (1K+ downloads, 4.5★), built at MGE for Prahu Hub
 - Hero stats: 7+ → 9+ live products, 2K+ → 8K+ downloads
 - Experience: Prahu Hub entry notes RoRo Scanner and JN Member were built at MGE, Prahu Hub's vendor, before its IT division moved in-house
-- Open source: added pub.dev packages widget_to_img and save_to_dir; dropped an older repo
+- Open source: added pub.dev packages widget_to_img and save_to_dir; flutter_notification_wrapper now links to its pub.dev page; dropped an older repo
 - Stack and services: Claude AI → Claude Code, to match the GitHub profile
 
 ## 2026-12-17
