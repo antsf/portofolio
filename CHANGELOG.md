@@ -6,6 +6,11 @@
      May 2026 – now      : Plain HTML (GitHub Pages)
 -->
 
+## 2026-12-19
+
+### Changed
+- Open source: flutter_corekit is now listed as antsf_flutter_corekit, linked to its pub.dev page
+
 ## 2026-12-18
 
 ### Added
