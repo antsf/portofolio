@@ -451,6 +451,8 @@ body::before {
 .tag.teal { background: rgba(139,245,208,0.07); border-color: rgba(139,245,208,0.28); color: var(--accent2); }
 .tag.amber { background: rgba(245,200,66,0.07); border-color: rgba(245,200,66,0.28); color: var(--accent3); }
 .tag.dim { opacity: 0.5; font-style: italic; font-size: 11px; }
+.tag.has-ico { display: inline-flex; align-items: center; gap: 8px; padding-left: 10px; }
+.tag .ico { height: 16px; width: auto; max-width: 18px; object-fit: contain; flex: none; }
 .exp-items { margin-top: 56px; }
 .exp-item {
   display: grid; grid-template-columns: 220px 1fr;
@@ -859,13 +861,18 @@ footer {
       <div class="stack-cell" style="grid-column: 1 / -1;">
         <div class="stack-cell-label">AI-assisted Dev</div>
         <div class="tag-wrap">
-          <span class="tag hi">Hermes</span><span class="tag hi">Claude Code</span><span class="tag hi">Claude Design</span>
+          <span class="tag hi has-ico"><img class="ico" src="assets/icons/hermes.svg" alt="" loading="lazy">Hermes</span>
+          <span class="tag hi has-ico"><img class="ico" src="assets/icons/claude-code.svg" alt="" loading="lazy">Claude Code</span>
+          <span class="tag hi has-ico"><img class="ico" src="assets/icons/claude-design.svg" alt="" loading="lazy">Claude Design</span>
           <span class="tag dim">used every day</span>
         </div>
         <div class="stack-cell-label" style="margin: 24px 0 12px;">Also use</div>
         <div class="tag-wrap">
-          <span class="tag teal">Zed</span><span class="tag teal">Antigravity</span>
-          <span class="tag">OpenCode</span><span class="tag">Codex</span><span class="tag">Gemini</span>
+          <span class="tag teal has-ico"><img class="ico" src="assets/icons/zed.svg" alt="" loading="lazy">Zed</span>
+          <span class="tag teal has-ico"><img class="ico" src="assets/icons/antigravity.svg" alt="" loading="lazy">Antigravity</span>
+          <span class="tag has-ico"><img class="ico" src="assets/icons/opencode.svg" alt="" loading="lazy">OpenCode</span>
+          <span class="tag has-ico"><img class="ico" src="assets/icons/codex.svg" alt="" loading="lazy">Codex</span>
+          <span class="tag has-ico"><img class="ico" src="assets/icons/gemini.svg" alt="" loading="lazy">Gemini</span>
         </div>
       </div>
     </div>

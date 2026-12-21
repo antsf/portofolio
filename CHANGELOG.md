@@ -8,7 +8,14 @@
 
 ## 2026-12-21
 
+### Added
+- Stack: Cloudflare Workers (Backend & Web tag, marquee, Backend & Integration service)
+- Stack: new full-width "AI-assisted Dev" cell. Every day: Hermes, Claude Code, Claude Design. Also use: Zed, Antigravity, OpenCode, Codex, Gemini
+- Brand logos for each AI tool, self-hosted in `assets/icons/` (recolored for the dark background: OpenCode, Zed, Hermes)
+
 ### Changed
+- AI tools moved out of Design & Productivity into their own cell
+- Service 06 "AI-assisted Dev Workflow" lists daily tools first
 - ANAKING card: 500+ downloads
 
 ### Removed
