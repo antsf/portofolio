@@ -6,6 +6,50 @@
      May 2026 – now      : Plain HTML (GitHub Pages)
 -->
 
+## 2026-12-21
+
+### Changed
+- ANAKING card: 500+ downloads
+
+### Removed
+- Elisoft from Experience
+
+## 2026-12-19
+
+### Changed
+- Open source: flutter_corekit is now listed as antsf_flutter_corekit, linked to its pub.dev page
+
+## 2026-12-18
+
+### Added
+- Project cards for RoRo Scanner (5K+ downloads, 4.2★) and JN Member (1K+ downloads, 4.5★), built at MGE for Prahu Hub
+- Hero stats: 7+ → 9+ live products, 2K+ → 8K+ downloads
+- Experience: Prahu Hub entry notes RoRo Scanner and JN Member were built at MGE, Prahu Hub's vendor, before its IT division moved in-house
+- Open source: added pub.dev packages widget_to_img and save_to_dir; flutter_notification_wrapper now links to its pub.dev page; dropped an older repo
+- Stack and services: Claude AI → Claude Code, to match the GitHub profile
+
+## 2026-12-17
+
+### Changed
+- Project cards: real Play Store names (Driver Hub, Trantara, Ant POS, ANAKING, Tambal Ban Online, Draiv Stock, LoundryGo), category line, Prahu Hub / Client / Own product label, "View on Play Store" hint, reordered strongest first
+- Hero: one line on who I help, third stat AI Workflow → 2K+ downloads, brighter gray words, badge says freelance & full-time
+- Marquee: Swift Learning → Riverpod
+- Experience: Prahu Hub bullet names shipped apps; freelance bullet wording fixed
+- Stack: Swift ↗ → Swift (learning)
+- About: AI Orchestrator line now names Rumah Kaca
+- Contact: email shown as text, clearer intro line
+- Page title and meta description/og tags
+
+### Added
+- "Building now" section (Rumah Kaca, Expense)
+- "Open source" list (flutter_corekit, antsf_flutter_starter, flutter_notification_wrapper)
+- Mobile menu button
+- Custom cursor hidden on touch screens; reduced-motion support
+
+### Fixed
+- Removed `<base target="_blank">` so in-page links (Hire Me, nav) stay in the same tab
+- Mobile hero no longer leaves a large empty space above the headline
+
 ## 2026-05-19
 
 ### Changed
