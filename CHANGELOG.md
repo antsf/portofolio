@@ -11,6 +11,9 @@
 ### Changed
 - ANAKING card: 500+ downloads
 
+### Removed
+- Elisoft from Experience
+
 ## 2026-12-19
 
 ### Changed
