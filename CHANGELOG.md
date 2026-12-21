@@ -6,6 +6,11 @@
      May 2026 – now      : Plain HTML (GitHub Pages)
 -->
 
+## 2026-12-21
+
+### Changed
+- ANAKING card: 500+ downloads
+
 ## 2026-12-19
 
 ### Changed
